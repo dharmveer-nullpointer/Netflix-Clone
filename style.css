@@ -21,3 +21,16 @@ body {
   position: absolute;
   top: 0;
 }
+nav {
+  max-width: 60vw;
+  margin: auto;
+  height: 52px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav img {
+  width: 113px;
+  position: relative;
+  z-index: 10;
+}
