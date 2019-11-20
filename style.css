@@ -13,3 +13,11 @@ body {
   height: 80vh;
   position: relative;
 }
+.main .black {
+  height: 80vh;
+  width: 100%;
+  opacity: 0.5;
+  background-color: black;
+  position: absolute;
+  top: 0;
+}
