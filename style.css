@@ -46,3 +46,12 @@ nav img {
   border: none;
   font-weight: bolder;
 }
+.lang {
+  padding: 5px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  opacity: 0.5;
+  font-weight: bolder;
+}
