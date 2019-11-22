@@ -61,6 +61,24 @@ nav img {
   font-weight: 500;
   text-align: center;
 }
+.hero-section > :nth-child(3) {
+  font-size: 20px;
+  font-weight: 300;
+  text-align: center;
+}
+.line {
+  height: 5px;
+  background-color: gray;
+  opacity: 0.5;
+}
+.e-btn {
+  padding: 5px;
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  font-weight: bolder;
+}
 .sign-in {
   padding: 5px;
   background-color: red;
@@ -72,6 +90,15 @@ nav img {
 .lang {
   padding: 5px;
   background-color: black;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  opacity: 0.5;
+  font-weight: bolder;
+}
+.email {
+  padding: 5px;
+  background-color: rgba(23, 23, 23, 0.5);
   color: white;
   border-radius: 5px;
   border: none;
