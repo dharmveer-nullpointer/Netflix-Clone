@@ -9,6 +9,7 @@ A static landing page clone of Netflix India's homepage, built with plain HTML a
 - Hero section with a background image and overlay
 - Navigation bar with Netflix logo, language selector, and Sign In button
 - Email input field with a "Get Started" call-to-action
+- Embedded auto-playing preview videos in feature sections (sourced from Netflix CDN)
 
 ## Tech Stack
 

@@ -105,3 +105,41 @@ nav img {
   opacity: 0.5;
   font-weight: bolder;
 }
+.all-sec {
+    display : flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color : white;
+    height : 60vh;
+}
+
+.image-side {
+    display : flex;
+    justify-content: center;
+    align-items: center;
+}
+.image-side img {
+    position: relative;
+    height : 50vh; 
+    z-index: 2;
+}
+.image-side video {
+    position: absolute;
+    height : 30vh;
+}
+.content :first-child {
+    font-size: 40px;
+    font-weight: bolder;
+    text-align: center;
+}
+.content :nth-child(2) {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    gap : 10px;
+    width : 50vh;
+}
