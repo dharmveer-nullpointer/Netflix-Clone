@@ -113,6 +113,16 @@ nav img {
     height : 60vh;
 }
 
+@media screen and (max-width : 1300px){
+    .all-sec {
+        flex-wrap : wrap;
+        height : auto;
+    
+    }
+    .content{
+        padding: 20px 0px;
+    }
+}
 .image-side {
     display : flex;
     justify-content: center;

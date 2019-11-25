@@ -11,6 +11,7 @@ A static landing page clone of Netflix India's homepage, built with plain HTML a
 - Email input field with a "Get Started" call-to-action
 - Four feature/info sections highlighting Netflix offerings (TV, offline downloads, multi-device, kids profiles)
 - Embedded auto-playing preview videos in feature sections (sourced from Netflix CDN)
+- Basic responsive layout using a media query for screens below 1300px
 
 ## Tech Stack
 
