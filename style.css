@@ -153,3 +153,23 @@ nav img {
     gap : 10px;
     width : 50vh;
 }
+.faq h1 {
+    color : white;
+    text-align: center;
+    font-size: 50px;
+    margin-top : 10px;
+}
+.faq .ques{
+    color: white;
+    height : 50px;
+    background-color: #2d2d2d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width : 60vw;
+    margin: 20px auto;
+    padding: 0px 5px;
+}
+.feq .ques svg {
+    filter : invert(1);
+}
